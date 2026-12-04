@@ -1,12 +1,9 @@
 USAGE PERMISSION
 
-I grant permission for the system and parts of the system to be explicitly only used for
-teaching purposes only by Martin Hennecke.
+© 2026 Kateryna Lozinska. All rights reserved.
 
-Permission is not granted for artistic reuse, redistribution, publication,
-commercial use, or open-source reuse of the system or its parts.
+You're welcome to read the code and run it to try it out. Artistic reuse, redistribution, publication, commercial use and open-source reuse of the system or its parts need my permission.
 
-Author: Kateryna Lozinska
-This document was created digitally and is valid without a signature.
+Martin Hennecke may also use the system and its parts for teaching.
 
-Saarbrücken, 27.08.2026
+Madrid, 04.12.2026

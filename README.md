@@ -6,7 +6,7 @@ This started as a project for the seminar "Semantic music score generation", tau
 
 ![Score generated from the opening of A Christmas Carol](examples/dickens.png)
 
-<!-- video example -->
+[video example](examples/dickens.mp4)
 
 *The opening of Charles Dickens' "A Christmas Carol" (1843), analysed with VADER. Files: [MIDI](examples/dickens.midi) · [PDF score](examples/dickens.pdf) · [analysis](examples/dickens_analysis.json)*
 

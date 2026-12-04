@@ -1,0 +1,7 @@
+# needs Python 3.12 or newer (abjad 3.31 requires it)
+abjad>=3.31
+numpy
+vaderSentiment>=3.3.2
+# optional, only for --analyzer ollama (also needs Ollama and a downloaded model):
+# ollama
+# LilyPond itself must be installed separately, or with: pip install lilypond

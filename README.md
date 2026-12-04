@@ -3,10 +3,9 @@
 My system turns a text into a two-voice piano piece. It is LLM-powered, not LLM-based: the AI only handles the parameters, and all of the music generation is done in a very controlled manner, using music theory and composition basics. The outputs are a LilyPond score, a PDF and a MIDI file.
 
 This started as a project for the seminar "Semantic music score generation", taught by Martin Hennecke at Saarland University (UdS).
-
 ![Score generated from the opening of A Christmas Carol](examples/dickens.png)
 
-[video example](examples/dickens.mp4)
+https://github.com/user-attachments/assets/2ac1b99f-ba81-4839-84e5-e195d44ab378
 
 *The opening of Charles Dickens' "A Christmas Carol" (1843), analysed with VADER. Files: [MIDI](examples/dickens.midi) · [PDF score](examples/dickens.pdf) · [analysis](examples/dickens_analysis.json)*
 
